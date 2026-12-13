@@ -6,7 +6,7 @@
 
 <h1 align="center">
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32"/>
-  Hey, I'm <span>Tanmay Nagepatil</span>
+  Hey, I'm <span>Tanmay N</span>
 </h1>
 
 <p align="center">
@@ -21,7 +21,7 @@
 
 <p align="center">
   <a href="https://github.com/braindead2408"><img src="https://img.shields.io/badge/GitHub-braindead2408-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="mailto:brainsniper2408@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="mailto:tanmay2408@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <img src="https://img.shields.io/badge/Open_to-Cool_Projects-00E5FF?style=for-the-badge&logo=rocket&logoColor=white&labelColor=0B1026"/>
 </p>
 
@@ -253,7 +253,7 @@ flowchart LR
 <p align="center">
   <a href="https://github.com/braindead2408"><img src="https://skillicons.dev/icons?i=github"/></a>
   &nbsp;
-  <a href="mailto:brainsniper2408@gmail.com"><img src="https://skillicons.dev/icons?i=gmail"/></a>
+  <a href="mailto:tanmay2408@gmail.com"><img src="https://skillicons.dev/icons?i=gmail"/></a>
 </p>
 
 <p align="center">
