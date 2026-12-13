@@ -30,7 +30,7 @@
 ## 🧬 `whoami`
 
 <p align="center">
-  <img src="./assets/whoami.svg" alt="Animated terminal: whoami - Tanmay Nagepatil (BrainDead2408), Associate Manager at Tata Digital, MCA Data Science" width="100%"/>
+  <img src="./whoami.svg" alt="Animated terminal: whoami - Tanmay Nagepatil (BrainDead2408), Associate Manager at Tata Digital, MCA Data Science" width="100%"/>
 </p>
 
 <p align="center">
